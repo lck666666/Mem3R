@@ -1,7 +1,7 @@
 <div align="center">
 <h1>Mem3R: Streaming 3D Reconstruction with Hybrid Memory</h1>
 
-<h2>WACV 2027</h2>
+<h2>WACV 2027 (Oral)</h2>
 
 <a href="https://lck666666.github.io/Mem3R/Mem3R_WACV_2027.pdf"><img src="https://img.shields.io/badge/Paper-PDF-red" alt="Paper"></a>
 <a href="https://arxiv.org/abs/2604.07279"><img src="https://img.shields.io/badge/arXiv-2604.07279-b31b1b.svg" alt="arXiv"></a>
